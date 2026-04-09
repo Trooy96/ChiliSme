@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Chililabombwe SMEs Business Association - Connecting local businesses with mining opportunities">
+  <title>Chililabombwe SMEs Business Association</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+      <div class="flex items-center gap-4">
+        <div class="w-11 h-11 bg-gradient-to-br from-[#F9C300] to-amber-400 rounded-2xl flex items-center justify-center text-[#0A2540] font-bold text-3xl">CS</div>
+        <div>
+          <h1 class="text-2xl font-bold text-white">Chililabombwe SMEs</h1>
+          <p class="text-xs text-zinc-400 tracking-widest">BUSINESS ASSOCIATION</p>
+        </div>
+      </div>
+      <div class="hidden md:flex items-center gap-8 text-sm font-medium">
+        <a href="index.html" class="hover:text-[#F9C300]">Home</a>
+        <a href="about.html" class="hover:text-[#F9C300]">About</a>
+        <a href="impact.html" class="hover:text-[#F9C300]">Impact</a>
+        <a href="services.html" class="hover:text-[#F9C300]">Services</a>
+        <a href="membership.html" class="hover:text-[#F9C300]">Membership</a>
+        <a href="news.html" class="hover:text-[#F9C300]">News</a>
+        <a href="contact.html" class="hover:text-[#F9C300]">Contact</a>
+      </div>
+      <button onclick="toggleMobileMenu()" class="md:hidden text-3xl text-white">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+    <div id="mobileMenu" class="hidden md:hidden bg-[#0A2540] px-6 pb-6 text-sm">
+      <a href="index.html" class="block py-3 hover:text-[#F9C300]">Home</a>
+      <a href="about.html" class="block py-3 hover:text-[#F9C300]">About</a>
+      <a href="impact.html" class="block py-3 hover:text-[#F9C300]">Impact</a>
+      <a href="services.html" class="block py-3 hover:text-[#F9C300]">Services</a>
+      <a href="membership.html" class="block py-3 hover:text-[#F9C300]">Membership</a>
+      <a href="news.html" class="block py-3 hover:text-[#F9C300]">News</a>
+      <a href="contact.html" class="block py-3 hover:text-[#F9C300]">Contact</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero-bg min-h-screen flex items-center">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+      <h2 class="text-[#F9C300] text-xl tracking-[4px] mb-4">CHILILABOMBWE • COPPERBELT • ZAMBIA</h2>
+      <h1 class="text-6xl md:text-7xl font-bold text-white leading-none mb-6">Empowering Local Entrepreneurs</h1>
+      <p class="text-2xl max-w-3xl mx-auto mb-10">We connect Small and Medium Enterprises in Chililabombwe with real mining opportunities at Konkola Copper Mines, Mingomba Mine and other major projects.</p>
+      
+      <div class="flex flex-col md:flex-row gap-6 justify-center mb-16">
+        <a href="membership.html" class="btn-gold px-12 py-5 rounded-2xl text-xl font-semibold">Join the Association Today</a>
+        <a href="contact.html" class="border-2 border-white px-12 py-5 rounded-2xl text-xl font-semibold hover:bg-white hover:text-[#0A2540]">Get In Touch</a>
+      </div>
+
+      <!-- Quick Stats -->
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-8 max-w-4xl mx-auto">
+        <div class="text-center">
+          <div class="text-5xl font-bold text-[#F9C300]">50+</div>
+          <div class="text-sm text-zinc-400 mt-1">Active SME Members</div>
+        </div>
+        <div class="text-center">
+          <div class="text-5xl font-bold text-[#F9C300]">1</div>
+          <div class="text-sm text-zinc-400 mt-1">Major MoU Signed</div>
+        </div>
+        <div class="text-center">
+          <div class="text-5xl font-bold text-[#F9C300]">200+</div>
+          <div class="text-sm text-zinc-400 mt-1">Jobs Supported</div>
+        </div>
+        <div class="text-center">
+          <div class="text-5xl font-bold text-[#F9C300]">5+</div>
+          <div class="text-sm text-zinc-400 mt-1">Pitch Days Held</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY JOIN US -->
+  <section class="py-24 bg-[#0F1C2E]">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center mb-16">Why SMEs Choose Us</h2>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="card p-10 rounded-3xl">
+          <i class="fa-solid fa-link text-6xl text-[#F9C300] mb-6"></i>
+          <h3 class="text-2xl font-bold mb-4">Direct Mining Access</h3>
+          <p class="text-zinc-400">We link you directly with Konkola Copper Mines, Mingomba Mine and other projects for contracts and supply opportunities.</p>
+        </div>
+        <div class="card p-10 rounded-3xl">
+          <i class="fa-solid fa-chalkboard-user text-6xl text-[#F9C300] mb-6"></i>
+          <h3 class="text-2xl font-bold mb-4">Training & Development</h3>
+          <p class="text-zinc-400">Regular workshops, mentorship and business skills training to help your company grow professionally.</p>
+        </div>
+        <div class="card p-10 rounded-3xl">
+          <i class="fa-solid fa-scale-balanced text-6xl text-[#F9C300] mb-6"></i>
+          <h3 class="text-2xl font-bold mb-4">Strong Advocacy</h3>
+          <p class="text-zinc-400">We represent your interests with government, mining companies and other stakeholders.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LATEST NEWS TEASER -->
+  <section class="py-24 bg-[#0A2540]">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="flex justify-between items-center mb-12">
+        <h2 class="text-4xl font-bold">Latest News</h2>
+        <a href="news.html" class="text-[#F9C300] hover:underline flex items-center gap-2">
+          View all news <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+      <div class="grid md:grid-cols-2 gap-8">
+        <div class="card p-8 rounded-3xl">
+          <span class="text-[#F9C300] text-sm">February 2026</span>
+          <h3 class="text-2xl font-bold mt-4">MoU Signed with Mingomba Mine</h3>
+          <p class="text-zinc-400 mt-3">A major breakthrough for local SMEs to access contracts before mine production begins.</p>
+        </div>
+        <div class="card p-8 rounded-3xl">
+          <span class="text-[#F9C300] text-sm">January 2026</span>
+          <h3 class="text-2xl font-bold mt-4">Successful SME Pitch Day</h3>
+          <p class="text-zinc-400 mt-3">Local entrepreneurs presented business proposals directly to mining companies.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CALL TO ACTION -->
+  <section class="py-20 bg-gradient-to-r from-[#0A2540] to-[#1A2A44]">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <h2 class="text-4xl font-bold mb-6">Ready to Grow Your Business?</h2>
+      <p class="text-xl text-zinc-400 mb-10">Join the Chililabombwe SMEs Business Association today and open doors to real mining opportunities.</p>
+      <a href="membership.html" class="btn-gold px-16 py-6 rounded-2xl text-2xl inline-block">Become a Member Now</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#0A2540] py-12 text-center text-zinc-400 text-sm">
+    © 2026 Chililabombwe SMEs Business Association • Konkola Mine Club, Chililabombwe, Zambia
+  </footer>
+
+  <!-- FLOATING WHATSAPP -->
+  <a href="https://wa.me/260969931678" target="_blank" 
+     class="fixed bottom-8 right-8 bg-[#25D366] w-16 h-16 rounded-3xl flex items-center justify-center shadow-2xl text-white text-4xl z-[9999] animate-pulse hover:scale-110 transition">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>

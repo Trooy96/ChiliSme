@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - Chililabombwe SMEs Business Association</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+      <div class="flex items-center gap-4">
+        <div class="w-11 h-11 bg-gradient-to-br from-[#F9C300] to-amber-400 rounded-2xl flex items-center justify-center text-[#0A2540] font-bold text-3xl">CS</div>
+        <div>
+          <h1 class="text-2xl font-bold text-white">Chililabombwe SMEs</h1>
+          <p class="text-xs text-zinc-400 tracking-widest">BUSINESS ASSOCIATION</p>
+        </div>
+      </div>
+      <div class="hidden md:flex items-center gap-8 text-sm font-medium">
+        <a href="index.html" class="hover:text-[#F9C300]">Home</a>
+        <a href="about.html" class="hover:text-[#F9C300]">About</a>
+        <a href="impact.html" class="hover:text-[#F9C300]">Impact</a>
+        <a href="services.html" class="hover:text-[#F9C300]">Services</a>
+        <a href="membership.html" class="hover:text-[#F9C300]">Membership</a>
+        <a href="news.html" class="hover:text-[#F9C300]">News</a>
+        <a href="contact.html" class="hover:text-[#F9C300]">Contact</a>
+      </div>
+      <button onclick="toggleMobileMenu()" class="md:hidden text-3xl text-white">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+    <div id="mobileMenu" class="hidden md:hidden bg-[#0A2540] px-6 pb-6 text-sm">
+      <a href="index.html" class="block py-3 hover:text-[#F9C300]">Home</a>
+      <a href="about.html" class="block py-3 hover:text-[#F9C300]">About</a>
+      <a href="impact.html" class="block py-3 hover:text-[#F9C300]">Impact</a>
+      <a href="services.html" class="block py-3 hover:text-[#F9C300]">Services</a>
+      <a href="membership.html" class="block py-3 hover:text-[#F9C300]">Membership</a>
+      <a href="news.html" class="block py-3 hover:text-[#F9C300]">News</a>
+      <a href="contact.html" class="block py-3 hover:text-[#F9C300]">Contact</a>
+    </div>
+  </nav>
+
+  <!-- HERO BANNER -->
+  <section class="bg-[#0A2540] py-20">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+      <h1 class="text-5xl md:text-6xl font-bold text-white mb-6">Get In Touch</h1>
+      <p class="text-xl text-zinc-400 max-w-2xl mx-auto">We’re here to support your business. Reach out to us anytime.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="py-24">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid md:grid-cols-2 gap-16">
+
+        <!-- Contact Details & Form -->
+        <div>
+          <div class="space-y-10 mb-12">
+            <div class="flex gap-6">
+              <i class="fa-solid fa-map-marker-alt text-5xl text-[#F9C300] flex-shrink-0"></i>
+              <div>
+                <p class="font-semibold text-lg">Office Location</p>
+                <p class="text-zinc-300">Konkola Mine Club<br>Chililabombwe, Zambia</p>
+              </div>
+            </div>
+
+            <div class="flex gap-6">
+              <i class="fa-solid fa-phone text-5xl text-[#F9C300] flex-shrink-0"></i>
+              <div>
+                <p class="font-semibold text-lg">Call or WhatsApp</p>
+                <a href="tel:+260969931678" class="text-[#F9C300] hover:underline block text-xl">+260 969 931 678</a>
+                <a href="tel:+260966945105" class="text-[#F9C300] hover:underline block text-xl">+260 966 945 105</a>
+              </div>
+            </div>
+
+            <div class="flex gap-6">
+              <i class="fa-solid fa-envelope text-5xl text-[#F9C300] flex-shrink-0"></i>
+              <div>
+                <p class="font-semibold text-lg">Email</p>
+                <a href="mailto:chililabombwesmes@gmail.com" class="text-[#F9C300] hover:underline">chililabombwesmes@gmail.com</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <form id="contactForm" class="space-y-6">
+            <div class="grid md:grid-cols-2 gap-6">
+              <input type="text" id="name" placeholder="Your Full Name" required
+                     class="w-full bg-[#1A2A44] border border-zinc-700 rounded-2xl px-6 py-5 focus:border-[#F9C300] focus:outline-none">
+              <input type="tel" id="phone" placeholder="Phone Number" required
+                     class="w-full bg-[#1A2A44] border border-zinc-700 rounded-2xl px-6 py-5 focus:border-[#F9C300] focus:outline-none">
+            </div>
+            <input type="email" id="email" placeholder="Email Address (optional)"
+                   class="w-full bg-[#1A2A44] border border-zinc-700 rounded-2xl px-6 py-5 focus:border-[#F9C300] focus:outline-none">
+            <textarea id="message" rows="6" placeholder="Your Message or Enquiry (e.g. Membership, Tender, Partnership)" required
+                      class="w-full bg-[#1A2A44] border border-zinc-700 rounded-2xl px-6 py-5 focus:border-[#F9C300] focus:outline-none"></textarea>
+            
+            <button type="submit" 
+                    class="w-full btn-gold py-6 rounded-2xl text-xl font-semibold flex items-center justify-center gap-3">
+              <i class="fa-solid fa-paper-plane"></i>
+              SEND MESSAGE
+            </button>
+          </form>
+        </div>
+
+        <!-- MAP -->
+        <div class="rounded-3xl overflow-hidden shadow-2xl border border-zinc-700">
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3791.0!2d27.843!3d-12.375!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTLCsDIyJzMwLjAiUyAyN8KwNTAnMzUuMiJF!5e0!3m2!1sen!2szm!4v1743000000000" 
+            width="100%" 
+            height="520" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+          <div class="bg-[#1A2A44] p-4 text-center text-sm text-zinc-400">
+            📍 Konkola Mine Club, Chililabombwe – Click to open in Google Maps
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#0A2540] py-12 text-center text-zinc-400 text-sm">
+    © 2026 Chililabombwe SMEs Business Association • Konkola Mine Club, Chililabombwe, Zambia
+  </footer>
+
+  <!-- FLOATING WHATSAPP -->
+  <a href="https://wa.me/260969931678" target="_blank" 
+     class="fixed bottom-8 right-8 bg-[#25D366] w-16 h-16 rounded-3xl flex items-center justify-center shadow-2xl text-white text-4xl z-[9999] animate-pulse hover:scale-110 transition">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
